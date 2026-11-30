@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// Parameters:
 /// * [pincode] - Six-digit PIN code
 /// * [office] - Post office name or part of it [maxLength: 100]
-/// * [district] - District name [maxLength: 80]
+/// * [district] - District name. Former and everyday city names work (Bangalore, Gurgaon, Bombay, Noida, Delhi), and a name that is the start of several districts returns all of them (Bengaluru covers Bengaluru Urban and Rural) [maxLength: 80]
 /// * [state] - State or union territory name [maxLength: 80]
 /// * [nearby] - With pincode, include the PIN codes within radius km
 /// * [radius] - Radius in km for nearby (1-50) [min: 1, max: 50]
