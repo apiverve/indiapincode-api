@@ -4,6 +4,6 @@ require_relative "apiverve_indiapincode/client"
 
 module APIVerve
   module Indiapincode
-    VERSION = "1.2.6"
+    VERSION = "1.2.7"
   end
 end
