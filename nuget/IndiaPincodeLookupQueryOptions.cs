@@ -23,7 +23,7 @@ namespace APIVerve.API.IndiaPincodeLookup
         public string Office { get; set; }
 
         /// <summary>
-        /// District name
+        /// District name. Former and everyday city names work (Bangalore, Gurgaon, Bombay, Noida, Delhi), and a name that is the start of several districts returns all of them (Bengaluru covers Bengaluru Urban and Rural)
         /// </summary>
         [JsonProperty("district")]
         public string District { get; set; }
