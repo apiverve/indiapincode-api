@@ -55,7 +55,7 @@ final _formatPatterns = {
 /// * [state] - State or union territory name [maxLength: 80]
 /// * [nearby] - With pincode, include the PIN codes within radius km
 /// * [radius] - Radius in km for nearby (1-50) [min: 1, max: 50]
-/// * [limit] - Maximum PIN codes to return for searches (1-50) [min: 1, max: 50]
+/// * [limit] - Maximum PIN codes to return for searches (1-50); free plans get up to 5 [min: 1, max: 50]
 class IndiapincodeClient {
   final String apiKey;
   final String baseUrl;
