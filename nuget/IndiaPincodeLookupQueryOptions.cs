@@ -47,7 +47,7 @@ namespace APIVerve.API.IndiaPincodeLookup
         public double? Radius { get; set; }
 
         /// <summary>
-        /// Maximum PIN codes to return for searches (1-50)
+        /// Maximum PIN codes to return for searches (1-50); free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
