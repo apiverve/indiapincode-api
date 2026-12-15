@@ -77,7 +77,9 @@ paths:
           schema:
             type: integer
           required: false
-          description: Maximum PIN codes to return for searches (1-50)
+          description: >-
+            Maximum PIN codes to return for searches (1-50); free plans get up
+            to 5
           example: 10
       responses:
         '200':
